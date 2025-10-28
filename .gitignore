@@ -1,0 +1,24 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+miniTransformer.venv/
+
+# PyTorch Lightning logs
+lightning_logs/
+
+# Model checkpoints
+*.pt
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary editor files
+*.swp
+*.tmp
